@@ -27,13 +27,19 @@ El objetivo es facilitar el aprendizaje progresivo mediante módulos estructurad
 
 repositorio-python-secundaria/
 
-01_introduccion/
-02_variables_tipos/
-03_condicionales/
-04_bucles/
-05_funciones/
+├── 01_introduccion/
 
-recursos_adicionales/
+├── 02_variables_tipos/
+
+├── 03_condicionales/
+
+├── 04_bucles/
+
+├── 05_funciones/
+
+│
+
+└── recursos_adicionales/
 
 Cada módulo contiene:
 
