@@ -1,0 +1,5 @@
+Editor recomendado: Visual Studio Code
+Lenguaje: Python 3
+Plataformas online para programar sin descargar nada:
+- https://replit.com/
+- https://colab.research.google.com/
